@@ -1,0 +1,1 @@
+Stage all changes, write a short descriptive commit message based on what changed, commit, and push to origin. Use `git add -A`, then `git diff --cached --stat` to understand what changed before writing the message.
